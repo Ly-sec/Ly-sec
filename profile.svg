@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1352" viewBox="0 0 1024 1352" role="img" aria-labelledby="title description">
   <title id="title">Ly-sec</title>
-  <desc id="description">“The best way to predict the future is to invent it.” — Alan Kay. noctalia — A sleek, customizable desktop shell crafted for Wayland. umbriel — A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations. luciole — A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns. nixos — My NixOS configuration · 4,929 contributions in the last year.</desc>
+  <desc id="description">“The best way to predict the future is to invent it.” — Alan Kay. noctalia — A sleek, customizable desktop shell crafted for Wayland. umbriel — A Wayland compositor designed for daily use, with scrolling, dwindle, master, and stacking layouts, per-output workspaces, window rules, blur, shadows, and fluid animations. luciole — A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns. nixos — My NixOS configuration · 4,930 contributions in the last year.</desc>
   <metadata><![CDATA[Copyright 2023 The Soft Type Project Authors (https://github.com/scfried/soft-type-jersey)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -363,7 +363,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.]]></metadata>
     </g>
     <g transform="translate(312 244)">
       <use xlink:href="#people" transform="scale(2)" class="accent"/>
-      <text x="30" y="17" font-size="18"><tspan font-weight="700" class="ink">181</tspan> followers</text>
+      <text x="30" y="17" font-size="18"><tspan font-weight="700" class="ink">182</tspan> followers</text>
     </g>
   </g>
     <g transform="translate(70 342)">
@@ -489,7 +489,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.]]></metadata>
     <use xlink:href="#calendar-card"/>
     <g transform="translate(24 42)">
       <use xlink:href="#calendar" class="accent" transform="translate(0 -21) scale(2)"/>
-      <text class="ink" x="37" font-size="25" letter-spacing="-.6">4,929 contributions in the last year</text>
+      <text class="ink" x="37" font-size="25" letter-spacing="-.6">4,930 contributions in the last year</text>
       <g class="muted" font-size="16" transform="translate(748 -3)">
         <text x="-10" text-anchor="end">Less</text>
         <path class="day0" d="M2 -13h9v2h2v9h-2v2h-9v-2h-2v-9h2Z"/>
