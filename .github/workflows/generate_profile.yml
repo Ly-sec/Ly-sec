@@ -22,22 +22,11 @@ jobs:
         with:
           bun-version: latest
 
-      - name: Setup Chrome
-        uses: browser-actions/setup-chrome@v1
-        id: setup-chrome
-        with:
-          chrome-version: stable
-
-      - name: Install dependencies
-        run: bun install
-        working-directory: .github/bun
-
       - name: Run Export Script
         run: bun run export
         working-directory: .github/bun
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PUPPETEER_EXECUTABLE_PATH: ${{ steps.setup-chrome.outputs.chrome-path }}
 
       - name: Commit and push changes
         run: |

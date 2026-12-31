@@ -1,0 +1,72 @@
+<!-- Pixel interpretation of Pollen's mark and Drift wallpaper. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="320" viewBox="0 0 1024 320" overflow="hidden">
+  <defs>
+    <radialGradient id="sky">
+      <stop stop-color="#f3cb8e" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#f3cb8e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sand" x2="0" y2="1">
+      <stop stop-color="#f3cb8e" stop-opacity=".75"/>
+      <stop offset=".62" stop-color="#f3cb8e" stop-opacity=".05"/>
+    </linearGradient>
+    <linearGradient id="amber" x2="0" y2="1">
+      <stop stop-color="#fd9900" stop-opacity=".9"/>
+      <stop offset=".47" stop-color="#fd9900" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#fd9900" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="silver" x2="0" y2="1">
+      <stop stop-color="#a9bccb" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#a9bccb" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="left">
+      <stop class="base"/>
+      <stop offset="1" class="base" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottom" x2="0" y2="1">
+      <stop class="base" stop-opacity="0"/>
+      <stop offset="1" class="base"/>
+    </linearGradient>
+    <pattern id="dither" width="2" height="2" patternUnits="userSpaceOnUse">
+      <path d="M0 0h1v1H0zm1 1h1v1H1Z" class="surface"/>
+    </pattern>
+    <path id="spark" d="M0-2h1v2h2v1H1v2H0V1h-2V0h2Z"/>
+    <path id="ridge" d="M96 60h8v-3h4v-3h4v-3h4v-3h4v-3h4v-3h4v-3h4v-2h4v-2h5v-2h5v-1h5v-1h10v1h6v1h5v2h5v2h5v2h4v2h4v2h4v2h4v2h4v2h4v2h6v2h6v2h10v1h28v24H96Z"/>
+    <path id="dune" d="M115 73h19v-1h12v-1h9v-1h8v-1h7v-2h7v-2h6v-2h6v-2h5v-2h5v-3h5v-3h5v-3h4v-3h4v-3h4v-3h4v-3h5v-3h5v-2h5v-2h6v-1h10v50H115Z"/>
+    <path id="bank" d="M96 54h8v-1h8v-1h14v1h9v1h7v2h6v2h6v2h6v2h6v2h5v2h5v2h6v2h6v1h6v1h8v1h12v-1h9v-1h7v-2h7v-2h6v-2h6v-2h7v17H96Z"/>
+    <!-- The two sides of the mark share a single pixel grid. -->
+    <g id="wing">
+      <path class="rim" d="M21 0h2v3h-2v1h-1v1h-1v1h-1v1h-2V6h-2V5h1V4h2V3h1V2h1V1h2ZM9 11v4H7v1H5v1H4v2h1v3H2v-2H1v-5h1v-1h2v-1h2v-1h1v-1Zm-2 21h3v3h1v3h1v1h5v-1h1v1h1v3h-9v-1H9v-2H8v-3H7Z"/>
+      <path fill="#fd9900" d="M11 8h3v1h2v1h2v1h2v5h1v3h-5v-1h-2v-1h-2v-4h-1Zm-3 15h5v1h4v3h-2v2h-2v1h-2v1H7v-1H4v-2h1v-1h1v-2h2Z"/>
+      <path fill="#f3cb8e" d="M11 8h3v1h2v1h-3v2h-2ZM8 22h5v1H9v1H8v1H6v-1h2Z"/>
+      <path fill="#935900" d="M12 16h2v1h2v1h-2v-1h-2ZM4 28h3v1h4v1H7v-1H4Z"/>
+    </g>
+    <g id="flower">
+      <use xlink:href="#wing"/>
+      <use xlink:href="#wing" transform="translate(46 0) scale(-1 1)"/>
+      <path fill="#fd9900" d="M22 16h2v1h2v1h1v1h2v1h1v3h-1v3h-1v3H18v-3h-1v-3h-1v-3h1v-1h2v-1h1v-1h2Zm-2 13h6v3h1v2h1v3h-1v2h-1v2h-1v2h-1v1h-2v-1h-1v-2h-1v-2h-1v-2h-1v-3h1v-2h1Z"/>
+      <path fill="#f3cb8e" d="M22 16h2v1h-2v1h-2v-1h2Zm-2 15h1v2h-1v4h-2v-3h1v-2h1Z"/>
+      <path fill="#935900" d="M26 27h2v2H18v-1h8Zm0 7h2v3h-1v2h-1v2h-1v2h-1v1h-2v-2h2v-3h1v-2h1Z"/>
+    </g>
+  </defs>
+
+  <g transform="scale(4)">
+    <ellipse cx="198" cy="36" rx="98" ry="70" fill="url(#sky)"/>
+    <use xlink:href="#ridge" class="surface"/>
+    <use xlink:href="#ridge" fill="url(#sand)"/>
+    <use xlink:href="#ridge" y="2" fill="url(#dither)" opacity=".25"/>
+    <use xlink:href="#dune" class="surface"/>
+    <use xlink:href="#dune" fill="url(#amber)"/>
+    <use xlink:href="#dune" y="3" fill="url(#dither)" opacity=".3"/>
+    <use xlink:href="#bank" class="surface"/>
+    <use xlink:href="#bank" fill="url(#silver)"/>
+    <rect x="96" width="64" height="84" fill="url(#left)"/>
+    <rect y="58" width="256" height="22" fill="url(#bottom)"/>
+    <g class="glints">
+      <use xlink:href="#spark" x="143" y="16"/>
+      <use xlink:href="#spark" x="225" y="14"/>
+      <use xlink:href="#spark" x="163" y="45"/>
+      <path d="M123 25h1v1h-1zm8-18h1v1h-1zm22 15h1v1h-1zm13-12h1v1h-1zm58 21h1v1h-1zm18-10h1v1h-1zm-8 26h1v1h-1z"/>
+    </g>
+    <use xlink:href="#flower" x="171" y="13"/>
+  </g>
+</svg>

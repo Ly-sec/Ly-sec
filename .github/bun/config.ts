@@ -5,25 +5,25 @@ export const config = {
     {
       owner: "noctalia-dev",
       name: "noctalia",
-      topic: "Wayland Desktop Shell",
+      topic: "Wayland desktop shell",
     },
     {
       owner: "noctalia-dev",
       name: "umbriel",
-      topic: "Wayland Compositor",
+      topic: "Wayland compositor",
     },
     {
       owner: "noctalia-dev",
-      name: "noctalia-greeter",
-      topic: "Greetd Greeter for Noctalia",
+      name: "luciole",
+      topic: "Wayland file manager",
     },
     {
       name: "nixos",
-      topic: "Declarative System",
+      topic: "My NixOS configuration",
       language: "Nix",
     },
   ],
   chronicle: {
-    stack: ["C", "C++", "NixOS", "Nim", "Emacs", "Wayland"],
+    stack: ["C", "C++", "Nim", "NixOS", "Wayland", "Emacs"],
   },
 };

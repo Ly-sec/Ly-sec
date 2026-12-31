@@ -64,6 +64,17 @@ const query = `
           }
         }
       }
+      profile: contributionsCollection {
+        contributionCalendar {
+          totalContributions
+          weeks {
+            contributionDays {
+              weekday
+              contributionLevel
+            }
+          }
+        }
+      }
       currentYear: contributionsCollection(from: $currentYearStart, to: $currentYearEnd) {
         contributionCalendar {
           totalContributions
@@ -158,6 +169,36 @@ async function fetchData(username: string) {
     process.exit(1);
   }
   return data.data;
+}
+
+const contributionLevels = {
+  NONE: 0,
+  FIRST_QUARTILE: 1,
+  SECOND_QUARTILE: 2,
+  THIRD_QUARTILE: 3,
+  FOURTH_QUARTILE: 4,
+};
+
+type CalendarDay = {
+  weekday: number;
+  contributionLevel: keyof typeof contributionLevels;
+};
+
+// GitHub's profile calendar starts on Sunday, unlike the fixed stats window.
+export function profileCalendar(calendar: {
+  totalContributions: number;
+  weeks: { contributionDays: CalendarDay[] }[];
+}) {
+  return {
+    total: calendar.totalContributions,
+    weeks: calendar.weeks.map(({ contributionDays }) => {
+      const levels = Array<number | null>(7).fill(null);
+      for (const day of contributionDays) {
+        levels[day.weekday] = contributionLevels[day.contributionLevel];
+      }
+      return levels;
+    }),
+  };
 }
 
 export async function generateStats() {
@@ -380,6 +421,7 @@ export async function generateStats() {
   }
 
   const chronicle = {
+    calendar: profileCalendar(user.profile.contributionCalendar),
     total_contribution_volume: currentTotal,
     growth_percentage: growth,
     most_used_language: mostUsedLanguage,
